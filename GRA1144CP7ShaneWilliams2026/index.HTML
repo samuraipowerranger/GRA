@@ -1,0 +1,146 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>AirBNB | Shane Williams, 2026</title>
+<style type="text/css">
+body {
+    margin: 0;
+    background-image: url(washington%20dc.jpeg);
+    background-size: cover;
+    height: 100vh;
+    background-position: center center;
+}
+header {
+    height: 72px;
+    background-color: #FFFFFF;
+}
+wrapper {
+    width: 1366px;
+    margin: auto;
+    display: block;
+    background-color: rgba(255,255,255,0.50);
+    height: 700px;
+}
+#Tabs1 ul {
+    background-image: none;
+    border: none;
+    background-color: transparent;
+    margin-top: 0px;
+}
+#Tabs1 {
+    background-color: rgba(255,255,255,0.50);
+    background-image: none;
+}
+#tabs-1 , #tabs-2, #tabs-3, #tabs-4, #tabs-5{
+    background-color: rgba(255,255,255,0.50);
+}
+.search {
+    border-radius: 20px;
+    padding: 10px;
+    background-color: rgba(230,79,79,1.00);
+    color: white;
+}
+
+input {
+    padding: 10px;
+    margin-left: 15px;
+}
+select {
+    padding: 10px;
+}
+</style>
+<link href="jQueryAssets/jquery.ui.core.min.css" rel="stylesheet" type="text/css">
+<link href="jQueryAssets/jquery.ui.theme.min.css" rel="stylesheet" type="text/css">
+<link href="jQueryAssets/jquery.ui.tabs.min.css" rel="stylesheet" type="text/css">
+<script src="jQueryAssets/jquery-1.11.1.min.js"></script>
+<script src="jQueryAssets/jquery.ui-1.10.4.tabs.min.js"></script>
+</head>
+
+<body>
+<header><img src="airbnb_vertical_lockup_web.png" alt="" width="75" height="77"></header>
+<wrapper>
+  <div id="Tabs1">
+    <ul>
+      <li><a href="#tabs-1">All</a></li>
+      <li><a href="#tabs-2">Homes</a></li>
+      <li><a href="#tabs-3">Hotels</a></li>
+      <li><a href="#tabs-4">Experiences</a></li>
+      <li><a href="#tabs-5">Services</a></li>
+    </ul>
+    <div id="tabs-1">
+      <p><input type="text" placeholder="Leaving from"><input type="date"><input type="text" placeholder="Going to"><input type="date">
+		  <select>
+		    <option value="0">Number of Travelers</option>
+		    <option value="1">1</option>
+		    <option value="2">2</option>
+		    <option value="3">3</option>
+		    <option value="4">4</option>
+		    <option value="5">5</option>
+		  </select>
+		  <input type="submit" class="search" value="Search">
+	  </p>
+    </div>
+    <div id="tabs-2">
+      <p><input type="text" placeholder="Leaving from"><input type="date"><input type="text" placeholder="Going to"><input type="date">
+		  <select>
+		    <option value="0">Number of Guests</option>
+		    <option value="1">1</option>
+		    <option value="2">2</option>
+		    <option value="3">3</option>
+		    <option value="4">4</option>
+		    <option value="5">5</option>
+		  </select>
+		  <input type="submit" class="search" value="Search">
+	  </p>
+    </div>
+    <div id="tabs-3">
+      <p><input type="text" placeholder="Leaving from"><input type="date"><input type="text" placeholder="Staying at"><input type="date">
+		  <select>
+		    <option value="0">Number of Travelers</option>
+		    <option value="1">1</option>
+		    <option value="2">2</option>
+		    <option value="3">3</option>
+		    <option value="4">4</option>
+		    <option value="5">5</option>
+		  </select>
+		  <input type="submit" class="search" value="Search">
+	  </p>
+    </div>
+    <div id="tabs-4">
+      <p><input type="text" placeholder="Leaving from"><input type="date"><input type="text" placeholder="Going to"><input type="date">
+		  <select>
+		    <option value="0">Number of Travelers</option>
+		    <option value="1">1</option>
+		    <option value="2">2</option>
+		    <option value="3">3</option>
+		    <option value="4">4</option>
+		    <option value="5">5</option>
+		  </select>
+		  <input type="submit" class="search" value="Search">
+	  </p>
+    </div>
+    <div id="tabs-5">
+      <p><input type="text" placeholder="Leaving from"><input type="date"><input type="text" placeholder="Going to"><input type="date">
+		  <select>
+		    <option value="0">Number of Travelers</option>
+		    <option value="1">1</option>
+		    <option value="2">2</option>
+		    <option value="3">3</option>
+		    <option value="4">4</option>
+		    <option value="5">5</option>
+		  </select>
+		  <input type="submit" class="search" value="Search">
+	  </p>
+    </div>
+  </div>
+</wrapper>
+<footer></footer>
+<script type="text/javascript">
+$(function() {
+	$( "#Tabs1" ).tabs(); 
+});
+</script>
+</body>
+</html>
+   

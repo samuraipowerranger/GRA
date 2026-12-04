@@ -1,0 +1,74 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>AirBNB | Shane Williams, 2026</title>
+<style type="text/css">
+body {
+    margin: 0;
+    background-image: url(washington%20dc.jpeg);
+    background-size: cover;
+    height: 100vh;
+    background-position: center center;
+}
+header {
+    height: 72px;
+    background-color: #FFFFFF;
+}
+wrapper {
+    width: 1366px;
+    margin: auto;
+    display: block;
+    background-color: rgba(255,255,255,0.50);
+    height: 700px;
+}
+#Tabs1 ul {
+    background-image: none;
+    border: none;
+    background-color: transparent;
+}
+</style>
+<link href="jQueryAssets/jquery.ui.core.min.css" rel="stylesheet" type="text/css">
+<link href="jQueryAssets/jquery.ui.theme.min.css" rel="stylesheet" type="text/css">
+<link href="jQueryAssets/jquery.ui.tabs.min.css" rel="stylesheet" type="text/css">
+<script src="jQueryAssets/jquery-1.11.1.min.js"></script>
+<script src="jQueryAssets/jquery.ui-1.10.4.tabs.min.js"></script>
+</head>
+
+<body>
+<header><img src="airbnb_vertical_lockup_web.png" alt="" width="75" height="77"></header>
+<wrapper>
+  <div id="Tabs1">
+    <ul>
+      <li><a href="#tabs-1">All</a></li>
+      <li><a href="#tabs-2">Homes</a></li>
+      <li><a href="#tabs-3">Hotels</a></li>
+      <li><a href="#tabs-4">Experiences</a></li>
+      <li><a href="#tabs-5">Services</a></li>
+    </ul>
+    <div id="tabs-1">
+      <p>Content 1</p>
+    </div>
+    <div id="tabs-2">
+      <p>Content 2</p>
+    </div>
+    <div id="tabs-3">
+      <p>Content 3</p>
+    </div>
+    <div id="tabs-4">
+      <p>Content 4</p>
+    </div>
+    <div id="tabs-5">
+      <p>Content 5</p>
+    </div>
+  </div>
+</wrapper>
+<footer></footer>
+<script type="text/javascript">
+$(function() {
+	$( "#Tabs1" ).tabs(); 
+});
+</script>
+</body>
+</html>
+   
